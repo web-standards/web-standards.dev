@@ -1,0 +1,11 @@
+title: 'The beauty of CSS mixins'
+alt: 'Title “The beauty of CSS mixins” above overlapping code cards with mixin definitions and their use in rules.'
+description: 'Reusable blocks of declarations, named breakpoints, and theming a site without exposing its HTML.'
+
+date: 2026-11-30
+links:
+- https://patrickbrosset.com/articles/2026-11-25-the-beauty-of-css-mixins/
+
+tags:
+- css
+- learn
