@@ -1,0 +1,11 @@
+title: 'HTML esoterica: `en-GB` vs `en_GB`'
+alt: 'Author’s photo in a circle surrounded by the words “div”, “role”, “span”, and “table”, the HTMHell logo, and title “HTML esoterica: en-GB vs en_GB”.'
+description: 'Why `lang` uses hyphens, Open Graph locales use underscores, and why a language isn’t a locale.'
+
+date: 2026-12-01
+links:
+- https://www.htmhell.dev/adventcalendar/2026/1/
+
+tags:
+- html
+- learn
