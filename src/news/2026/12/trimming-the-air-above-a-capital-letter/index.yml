@@ -1,0 +1,12 @@
+title: 'Trimming the air above a capital letter'
+alt: 'Title “Trimming the air above a capital letter”, proof cards with “Type”, “Über typography”, and “Set in lead.” marked with red metric lines, and Carmen Ansio with crossed arms.'
+description: 'How `text-box` removes the space around glyphs so padding and gaps match the design file.'
+
+date: 2026-12-03
+links:
+- https://www.carmenansio.com/articles/text-box-trim/
+
+tags:
+- css
+- typography
+- design
