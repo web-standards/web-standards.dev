@@ -1,0 +1,12 @@
+title: 'Multithreaded JavaScript'
+alt: 'Erik Arvidsson’s photo, title “Multithreaded JavaScript”, and two code examples using Thread, Lock, and asyncJoin() to share objects between threads.'
+description: 'Three experiments with shared-memory threads, from a compiler fork to the TC39 structs proposal.'
+
+date: 2026-12-04
+links:
+- https://blog.arv.tools/archives/2026/11/02/18.35.20/
+
+tags:
+- js
+- wasm
+- ecmascript
