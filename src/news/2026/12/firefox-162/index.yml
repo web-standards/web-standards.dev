@@ -1,0 +1,11 @@
+title: 'Firefox 162 release notes for developers'
+alt: 'Screenshot of browser developer tools with the Inspector panel open on web-standards.dev, a large Firefox logo overlaid, and the text “Firefox 162”.'
+description: 'Cross-document view transitions, `border-area` clipping, render blocking, and Declarative Web Push.'
+
+date: 2026-12-08
+links:
+- https://developer.mozilla.org/en-US/docs/Mozilla/Firefox/Releases/162
+
+tags:
+- firefox
+- browser
