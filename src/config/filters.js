@@ -36,19 +36,22 @@ export default (config) => {
 	config.addFilter('dateLong', (value) => {
 		return new Date(value).toLocaleString('en', {
 			dateStyle: 'long',
+			timeZone: 'UTC',
 		});
 	});
 
 	config.addFilter('dateShort', (value) => {
-		const articleYear = value.getFullYear();
+		const articleYear = value.getUTCFullYear();
 		const currentYear = new Date().getFullYear();
 		const dateFormat = articleYear < currentYear
 			? {
 				dateStyle: 'long',
+				timeZone: 'UTC',
 			}
 			: {
 				month: 'long',
 				day: 'numeric',
+				timeZone: 'UTC',
 			};
 
 		return value.toLocaleString('en', dateFormat);
