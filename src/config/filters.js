@@ -34,7 +34,7 @@ export default (config) => {
 	// Dates
 
 	config.addFilter('dateLong', (value) => {
-		return value.toLocaleString('en', {
+		return new Date(value).toLocaleString('en', {
 			dateStyle: 'long',
 		});
 	});
