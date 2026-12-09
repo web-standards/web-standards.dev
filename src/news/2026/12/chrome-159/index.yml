@@ -1,0 +1,11 @@
+title: 'What’s new in Chrome 159'
+alt: 'Graphic with the text “New in Chrome” and the number 159, alongside the Chrome logo on a yellow grid background.'
+description: 'Cross-origin `<iframe>` prerendering, `AccentColor` that follows `accent-color`, and better scroll snap.'
+
+date: 2026-12-10
+links:
+- https://chromestatus.com/release-notes/159
+
+tags:
+- chrome
+- browser
