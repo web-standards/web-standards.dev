@@ -1,0 +1,12 @@
+title: 'Cross-boundary CSS features for theming and layout in shadow DOM'
+alt: 'Title “Modern CSS Feature Support For Shadow DOM” with “Maintained by Adobe Spectrum Web Engineering” below and Stephanie Eckles’ photo in the corner.'
+description: 'How inheritance, `subgrid`, and container queries let components follow page themes and layouts.'
+
+date: 2026-12-14
+links:
+- https://shadow-dom-css.adobe.com/articles/cross-boundary-css-theming-layout-shadow-dom/
+
+tags:
+- css
+- webcomponents
+- layout
