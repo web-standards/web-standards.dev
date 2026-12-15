@@ -1,0 +1,12 @@
+title: 'Accessible interactive SVG maps'
+alt: 'HTMHell logo with the words “div”, “role”, “span”, and “table”, a map of Europe with countries filled with patterns, and title “Accessible interactive SVG maps”.'
+description: 'Roles, links, and a legend built with `<details>` that work for keyboard and screen reader users.'
+
+date: 2026-12-16
+links:
+- https://www.htmhell.dev/adventcalendar/2026/13/
+
+tags:
+- a11y
+- svg
+- html
