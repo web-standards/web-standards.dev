@@ -1,0 +1,13 @@
+title: 'Chrome DevTools performance tracks for web components'
+alt: 'A woman in a hat and coat looking through a magnifying glass, the Chrome DevTools Performance panel, and title “Chrome DevTools Performance Tracks for Web Components”.'
+description: 'See which Lit, Stencil, or custom element rendered, what changed, and why.'
+
+date: 2026-12-17
+links:
+- https://denodell.com/blog/chrome-devtools-performance-tracks-for-web-components
+
+tags:
+- devtools
+- webcomponents
+- performance
+- lit

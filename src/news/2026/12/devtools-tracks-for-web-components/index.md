@@ -1,0 +1,1 @@
+Den Odell built Tuppence, a library that adds custom tracks to the Performance panel, like React and Angular have. You can see which component updated, what changed, and what triggered it, and spot wasted renders, when nothing changed, and cascading updates. It works with Lit, Stencil, and plain custom elements, and isn’t shipped in production.
