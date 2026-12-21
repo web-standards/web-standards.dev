@@ -1,0 +1,12 @@
+title: 'Forced color testing'
+alt: 'Title “Forced color testing” by Robin Whittleton, Windows settings “Accessibility › Contrast themes” with theme previews, and the WCAG 2.2 page in a browser with a contrast theme.'
+description: 'Contrast themes on Windows, emulation in Firefox and DevTools, and Playwright screenshot tests.'
+
+date: 2026-12-21
+links:
+- https://www.robinwhittleton.com/2026/12/05/forced-colour-testing/
+
+tags:
+- a11y
+- testing
+- devtools
