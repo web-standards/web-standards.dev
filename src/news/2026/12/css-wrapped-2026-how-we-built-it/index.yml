@@ -1,0 +1,12 @@
+title: 'CSS wrapped 2026: how we built it'
+alt: 'A walking hand with a raised index finger and a face, and title “How we built CSS Wrapped 2026” with an arrow, a styles.css file, the Chrome logo, a folder, and a smaller smiling hand.'
+description: 'Scroll spy with fallbacks, a header that hides without JavaScript, and scripted demo videos.'
+
+date: 2026-12-22
+links:
+- https://developer.chrome.com/blog/css-wrapped-2026-case-study
+
+tags:
+- css
+- chrome
+- scroll
