@@ -1,0 +1,12 @@
+title: 'Is Google Tag Manager slowing down your website?'
+alt: 'Title “Is Google Tag Manager slowing down your website?” with a portrait and a DevTools Performance trace labeled “gtm.js request” and “gtm.init 500 ms”.'
+description: 'Async loading is only half the story, since GTM still competes for the main thread.'
+
+date: 2026-12-24
+links:
+- https://calendar.perfplanet.com/2026/is-google-tag-manager-slowing-down-your-website/
+
+tags:
+- performance
+- js
+- devtools
