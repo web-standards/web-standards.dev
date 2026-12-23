@@ -1,0 +1,12 @@
+title: 'State of JavaScript 2026 survey results'
+alt: '“State of JS 2026” logo in a hexagon over a chart of libraries from “Negative opinions” to “Positive opinions”, with start date November 5, end date December 5, and 2,627 respondents.'
+description: 'AI now writes most of the code, Vite dethrones Webpack, and the survey’s own future is unclear.'
+
+date: 2026-12-23
+links:
+- https://2026.stateofjs.com/en-US/
+
+tags:
+- js
+- report
+- stateof
