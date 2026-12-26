@@ -1,0 +1,12 @@
+title: 'ChromaType: syntax highlighting baked into the font'
+alt: 'ChromaType logo, title “Syntax highlighting, baked into the font”, font, theme, and language pickers, and highlighted TypeScript code.'
+description: 'A patched monospace font that colors code with OpenType rules and no extra markup.'
+
+date: 2026-12-28
+links:
+- https://paulirish.github.io/chromatype/
+
+tags:
+- typography
+- tools
+- css
