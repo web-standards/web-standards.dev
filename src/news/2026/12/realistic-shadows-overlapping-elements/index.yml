@@ -1,0 +1,11 @@
+title: 'Creating realistic shadows when elements overlap'
+alt: '“Style Dept.” shop page with a “Realistic shadows” toggle and three overlapping menus casting shadows: “Shop by department”, “Effects”, and “Shadows” with “Box shadow”, and the master.dev logo.'
+description: 'Drawing each shadow on the surface it falls on, so its size and blur match the real distance.'
+
+date: 2026-12-30
+links:
+- https://blog.master.dev/creating-realistic-shadows-when-elements-overlap/
+
+tags:
+- css
+- design
