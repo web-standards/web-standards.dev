@@ -1,0 +1,1 @@
+Bramus built a web editor and an open source CLI for recording demos without redoing takes by hand. In the editor, you can put clicks, typing, scrolling, and preferences like dark mode on a timeline and preview the result. The CLI then lets you replay the script in headless Chrome and get a 60 fps video in H.264 and AV1, plus an AVIF poster.

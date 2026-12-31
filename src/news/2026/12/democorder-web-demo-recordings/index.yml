@@ -1,0 +1,12 @@
+title: 'The Democorder: scripted, reproducible web demo recordings'
+alt: 'The Democorder logo with a pink flower, title “Scripted, reproducible web demo recordings”, and four steps: Democorder Studio, JSON, Democorder CLI, and video files.'
+description: 'Build a demo script in the browser, then replay it in headless Chrome to get a 60 fps video.'
+
+date: 2026-12-31
+links:
+- https://democorder.app/
+
+tags:
+- tools
+- video
+- chrome
