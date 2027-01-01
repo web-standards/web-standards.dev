@@ -1,0 +1,12 @@
+title: 'Paint the water, not the color'
+alt: 'Title “Paint the water, not the color”, Carmen Ansio with crossed arms, and three watercolor flowers with black pen outlines, green stems, and paint drops around them.'
+description: 'A canvas watercolor simulation with dark edges, blooms, and pigments that mix by absorbing light.'
+
+date: 2027-01-01
+links:
+- https://www.carmenansio.com/articles/paint-the-water/
+
+tags:
+- animation
+- js
+- svg
